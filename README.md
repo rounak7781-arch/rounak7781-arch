@@ -248,6 +248,16 @@ Currently learning Japanese with a focus on beginner-level reading, writing, voc
 <!-- PROJECTS:START -->
 ## 🚀 Latest Projects
 
+### [StudyMind](https://github.com/rounak7781-arch/StudyMind)
+StudyMind AI is an AI-powered study platform that helps students learn, manage tasks, generate quizzes and track their progress.
+
+⭐ 0 &nbsp; • &nbsp; 🍴 0
+
+### [mera-maal-hai-](https://github.com/rounak7781-arch/mera-maal-hai-)
+StudyMind AI is an AI-powered study platform that helps students learn, manage tasks, generate quizzes and track their progress.
+
+⭐ 0 &nbsp; • &nbsp; 🍴 0
+
 ### [deep_shit](https://github.com/rounak7781-arch/deep_shit)
 its an feedback webpage 
 
